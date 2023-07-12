@@ -51,8 +51,6 @@
 </nav>
 
 
-<p>{{toc}}</p>
-
 
 <h2 id="section1">1. Funktionsumfang</h2>
 
