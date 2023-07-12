@@ -549,10 +549,12 @@ Um den Ausschluss von Versandarten f&uuml;r das DHL Modul sicherzustellen, sollt
 <h2 id="section6"><strong>6. CSV-Export</strong></h2>
 
 <p>In der DHL Stapelverarbeitung gibt es die Option eines CSV-Export, in dem die ausgew&auml;hlten Bestellungen als CSV-Datei exportiert werden, die dann im Gesch&auml;ftskundenportal importiert werden kann.<br />
-Die Sendungsdaten in der CSV-Datei enthalten, wenn m&ouml;glich, eine Abrechnungsnummer.<br />
+
+Die Sendungsdaten in der CSV-Datei enthalten wenn m&ouml;glich eine Abrechnungsnummer.<br />
 Diese Abrechnungsnummer setzt sich aus der EKP, einer Verfahrens- und einer Teilnahmenummer zusammen.<br />
 Die EKP wird global gesetzt; Verfahrens- und Teilnahmenummern werden mit Versandarten verkn&uuml;pft.<br />
-Dies wird &uuml;ber <b>Erweiterungen &gt; Module &gt; Post &amp; DHL Versand&nbsp;&gt; Einstell.</b> konfiguriert.<br />
+Dies wird &uuml;ber <b>Erweiterungen &gt; Module &gt; Post &amp; DHL Versand&nbsp;&gt; Einstellungen</b> konfiguriert.<br />
+
 Wenn eine Bestellung abgeschlossen wird, wird die konfigurierte EKP sowie die mit der gew&auml;hlten Versandart verkn&uuml;pfte Verfahrens- bzw. Teilnahmenummer in die Bestellung &uuml;bernommen.<br />
 Diese Informationen k&ouml;nnen nachtr&auml;glich &uuml;ber <b>Bestellungen verwalten &gt; Bestellungen &gt; DHL</b> ge&auml;ndert werden.<br />
 Wenn einer Bestellung die Information &uuml;ber EKP, Verfahrens- oder Teilnahmenummer fehlen, wird diese erg&auml;nzt, sofern eine EKP konfiguriert bzw. eine Verfahrens- oder Teilnahmenummer mit der Versandart verkn&uuml;pft ist.</p>
