@@ -386,7 +386,7 @@ Um den Ausschluss von Versandarten f&uuml;r das DHL Modul sicherzustellen, sollt
 <p>Bitte beachten Sie: die Verantwortung f&uuml;r die Besorgung des l&auml;nderspezifischen Aufpreises tr&auml;gt ausschlie&szlig;lich der DHL-Kunde. Die Deutsche Post stellt&nbsp;keine Informationen &uuml;ber die voraussichtlichen Einfuhrabgaben zur Verf&uuml;gung. Es gibt aber verschiedene Anbieter die einen Duty &amp; Tax Calculator anbieten mit dem im Vorfeld die Abgaben berechnet werden k&ouml;nnen. Diese Abgaben k&ouml;nnen Sie dann ihren Kunden sofort bei Checkout in die Gesamtsumme miteinberechnen.&nbsp;</p>
 
 <p>F&uuml;r mehr Informationen sehen Sie bitte:
-[D_20220701_PDDP_Kundenpräsentation_DE.pdf](https://github.com/mediaopt/dhl-oxid-hub/files/12028717/D_20220701_PDDP_Kundenprasentation_DE.pdf)
+<a href=https://github.com/mediaopt/dhl-oxid-hub/files/12028717/D_20220701_PDDP_Kundenprasentation_DE.pdf>D_20220701_PDDP_Kundenpräsentation_DE.pdf</a>
 </p>
 
 <p>So wird die Option im Oxid Backend konfiguriert:&nbsp;</p>
