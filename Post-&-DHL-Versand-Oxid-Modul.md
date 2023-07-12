@@ -81,12 +81,14 @@
 
 <h2 id="section2">2. Support</h2>
 
-<p>Der First-Level-Support wird von DHL und der Second-Level-Support von mediaopt &uuml;bernommen. Daher bitten wir Sie, Ihre <strong><u>Support-Anfrage direkt an DHL zu richten.</u></strong> Nutzen Sie daf&uuml;r die folgende E-Mail-Adresse: techsupport@dhl.de.</p>
+<p>Der First-Level-Support wird von DHL und der Second-Level-Support von mediaopt &uuml;bernommen. Daher bitten wir Sie, Ihre <strong><u>Supportanfragen direkt an DHL zu richten.</u></strong> Nutzen Sie daf&uuml;r die folgende E-Mail-Adresse:
+<a href="mailto:techsupport@dhl.de"> techsupport@dhl.de. </a>
+</p>
 
 <h2 id="section3">3. Installation</h2>
 
 <p>Vor einer Neuinstallation sichern Sie bitte die Daten Ihres Shops. Sollten Sie ein Update vornehmen wollen und das Modul zuvor individuell angepasst haben, sichern Sie bitte Ihre &Auml;nderungen.&nbsp;<br />
-Sollten Sie Bedenken bez&uuml;glich der Installation des Moduls haben, lassen Sie diese von fachkundigem Personal vornehmen; gerne unterst&uuml;tzen wir Sie dabei. Dieses Modul wurde f&uuml;r die OXID Shop Editionen CE, PE, EE unter den o.g. Versionen entwickelt. Folgen Sie der Anleitung f&uuml;r einen problemlosen Betrieb. Sollte es Unklarheiten in den Installationsanweisungen geben, freuen wir uns &uuml;ber Ihr Feedback (support@mediaopt.de).</p>
+Sollten Sie Bedenken bez&uuml;glich der Installation des Moduls haben, lassen Sie diese von fachkundigem Personal vornehmen; gerne unterst&uuml;tzen wir Sie dabei. Dieses Modul wurde f&uuml;r die OXID Shop Editionen CE, PE, EE unter den o.g. Versionen entwickelt. Folgen Sie der Anleitung f&uuml;r einen problemlosen Betrieb. Sollte es Unklarheiten in den Installationsanweisungen geben, freuen wir uns &uuml;ber Ihr Feedback (<a href="mailto:support@mediaopt.de">support@mediaopt.de</a>).</p>
 
 <p>Bitte beachten Sie: damit das Modul problemlos funktioniert, muss es auf Ihrem PHP-Server <a href="https://www.php.net/manual/en/book.soap.php">die SOAP-Erweiterung</a> installiert werden.&nbsp;</p>
 
@@ -287,7 +289,7 @@ Des Weiteren k&ouml;nnen Sie daf&uuml;r eine separate Versandart anlegen und sie
 <ul>
 	<li>Maximale Trefferanzahl: Hier k&ouml;nnen Sie die maximale Anzahl an Treffern eines Suchergebnisses ausw&auml;hlen.</li>
 	<li>Radius der Standortsuche: sorgt f&uuml;r mehr oder weniger Ergebnisse, wir empfehlen den Wert 5000 f&uuml;r optimale Standortsuche.&nbsp;</li>
-	<li>API-Schl&uuml;ssel: Dieses Modul nutzt Google Maps um die Suchergebnisse darzustellen. Daher ist es erforderlich, einen API-Schl&uuml;ssel f&uuml;r Google Maps zu erzeugen und diesen unter dem Punkt &quot;Standortsuche&quot; einzutragen. Weitere Informationen zur Erzeugung eines solchen Schl&uuml;ssels finden Sie unter dem folgenden Link: https://developers.google.com/maps/documentation/javascript/get-api-key?hl=de#key</li>
+	<li>API-Schl&uuml;ssel: Dieses Modul nutzt Google Maps um die Suchergebnisse darzustellen. Daher ist es erforderlich, einen API-Schl&uuml;ssel f&uuml;r Google Maps zu erzeugen und diesen unter dem Punkt &quot;Standortsuche&quot; einzutragen. Weitere Informationen zur Erzeugung eines solchen Schl&uuml;ssels finden Sie unter dem folgenden Link: <a href="https://developers.google.com/maps/documentation/javascript/get-api-key?hl=de#key">https://developers.google.com/maps/documentation/javascript/get-api-key?hl=de#key</a>
 	<li>Sofern Sie Ihren Kunden den Direktversand an Postfilialen oder Paketshops anbieten m&ouml;chten, beachten Sie bitte folgenden Passus der Leistungsbeschreibung von DHL Paket (Anlage zum Gesch&auml;ftskundenvertrag): &bdquo;Der Absender stellt sicher, dass er berechtigt ist, der DHL die E-Mail-Adressen seiner Kunden zum Zwecke der Paketank&uuml;ndigung zu &uuml;bergeben.</li>
 	<li><strong>Um DHL-Standorte sehen zu k&ouml;nnen</strong>, brauchen Sie jetzt auch eine <strong>DHL Location API</strong>:&nbsp;<a href="https://developer.dhl.com/api-reference/location-finder#get-started-section/overview">https://developer.dhl.com/api-reference/location-finder#get-started-section/overview</a>&nbsp;. Lassen Sie sich beim DHL Developer Portal registrieren und erstellen Sie dort eine App, der Sie die Location API zuweisen. Den API Key tragen Sie bitte ins Modul Einstellungen -&gt; Standortsuche -&gt;&nbsp;DHL Standortsuche Passwort.</li>
 </ul>
