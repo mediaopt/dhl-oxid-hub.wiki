@@ -175,7 +175,7 @@ Bei Bedarf k&ouml;nnen die Informationen hiermit in das gew&uuml;nschte E-Mailte
 
 <h2 id="section4">4. Konfiguration</h2>
 
-<p>Unter&nbsp;<em>Erweiterung &gt; Module &gt; DHL Post &amp; Paket Versand &gt; Einstellungen </em>kann das Modul konfiguriert werden.</p>
+<p>Unter&nbsp;<em>Erweiterung &gt; Module &gt; Post &amp; Paket Versand &gt; Einstellungen </em>kann das Modul konfiguriert werden.</p>
 
 <h3 id="subsection10">4.1&nbsp; Zugangsdaten:</strong></h3>
 
@@ -186,7 +186,7 @@ Bei Bedarf k&ouml;nnen die Informationen hiermit in das gew&uuml;nschte E-Mailte
 <p><strong>Wichtig</strong>: Wenn Sie die Versand-Services testen m&ouml;chten, k&ouml;nnen Sie den Haken &quot;Nutze Testing-Webservice&quot; aktivieren, den Benutzernamen und Passwort leer lassen und als EKP &quot;3333333333&quot; eintragen - das gilt f&uuml;r die neue REST-API, mit der alten DHL API k&ouml;nnen Sie immer noch&nbsp;<br />
 &quot;2222222222&quot; verwenden. Beachten Sie, dass mit der neuen API im Testmodus die Teilnahmenummer 02 eingetragen werden muss, wenn Sie alle DHL Services testen m&ouml;chten. F&uuml;r die einfachte Versandlabelerstellung ohne weitere Services k&ouml;nnen Sie auch weiterhin &quot;01&quot; benutzen.&nbsp;</p>
 
-![image](https://github.com/mediaopt/dhl-oxid-hub/assets/138779501/34ee024c-370d-445c-b8de-5018fd660246)
+![image](https://github.com/mediaopt/dhl-oxid-hub/assets/138779501/30d0935c-3268-4e6b-a87c-f2f0a75a87e5)
 
 
 <p>&nbsp;</p>
@@ -219,11 +219,15 @@ Des Weiteren k&ouml;nnen Sie daf&uuml;r eine separate Versandart anlegen und sie
 
 <h3 id="subsection13"><strong>4.4&nbsp; Versand</strong></h3>
 
-<p><strong>F&uuml;r die in Ihrem DHL Konto freigeschaltete Versandoptionen k&ouml;nnen Sie in Ihrem Oxid-Shop separate Versandarten anlegen und sie unter dem Reiter DHL entsprechend konfigurieren. Siehe auch <a href="https://projects.mediaopt.de/projects/mopt-postp-ua/wiki/Wiki#48-Verfahrens--und-Teilnahmenummern">4.8</a>, <a href="https://projects.mediaopt.de/projects/mopt-postp-ua/wiki/Wiki#413-Konfiguration-von-Versand--und-Teilnahmenummern-im-OXID-Backend">4.13</a>.&nbsp;</strong></p>
+<p><strong>F&uuml;r die in Ihrem DHL Konto freigeschaltete Versandoptionen k&ouml;nnen Sie in Ihrem Oxid-Shop separate Versandarten anlegen und sie unter dem Reiter DHL entsprechend konfigurieren. Siehe auch 4.8, 4.13.&nbsp;</strong></p>
 
 <p>Hier k&ouml;nnen Sie den Versand konfigurieren, inklusive der Gewichtsermittlung, der Absenderdaten und der genutzten Services.</p>
 
-![image](https://github.com/mediaopt/dhl-oxid-hub/assets/138779501/4d4eb1f0-c83f-4f2f-a105-c5e7825be077)
+![image](https://github.com/mediaopt/dhl-oxid-hub/assets/138779501/5e80052e-3de8-4dd3-b6d7-d6eb955704b5)
+![image](https://github.com/mediaopt/dhl-oxid-hub/assets/138779501/851a8a7e-7589-4798-ad9e-7f38ecfa3cb9)
+
+![image](https://github.com/mediaopt/dhl-oxid-hub/assets/138779501/8fc9b519-94ed-4307-9bd7-52fc3e34c9a3)
+
 
 <p>&nbsp;</p>
 
