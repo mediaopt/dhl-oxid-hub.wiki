@@ -329,7 +329,7 @@ Die Darstellung im Frontend beginnt mit dem ersten m&ouml;glichen Liefertag und 
 
 <p>Verfahren:&nbsp;dieses bezeichnet DHL Produkte, die f&uuml;r den Versand genutzt werden. N&auml;here Informationen zum Thema DHL Produkte finden Sie&nbsp;<a href="https://www.dhl.de/de/geschaeftskunden.html">hier.</a></p>
 
-<p>Teilnahme-Nummer:&nbsp;diese erm&ouml;glicht die Untergliederung von Abrechnungen nach Standorten, Saisongesch&auml;ft oder unterschiedlichen Konditionen. Auch der umweltfreundliche Versand mit GoGreen wird als separate Teilnahme hinterlegt. Die Teilnahme ist 2-stellig numerisch von 00 bis 99 oder alphanumerisch von AA bis ZZ. Sie wird vom DHL Vertrieb vergeben. Zu jedem DHL Produkt (Verfahren) kann ein H&auml;ndler ein oder mehrere Teilnahmen verwenden. Es empfiehlt sich daher, dass die Anzahl der Teilnahmen bei der Konfiguration der Schnittstelle variabel zu halten. Siehe auch <a href="https://projects.mediaopt.de/projects/mopt-postp-ua/wiki/Wiki/#413-Konfiguration-von-Versand--und-Teilnahmenummern-im-OXID-Backend">Konfiguration von Versand- und Teilnahmenummern im OXID Backend</a>.</p>
+<p>Teilnahme-Nummer:&nbsp;diese erm&ouml;glicht die Untergliederung von Abrechnungen nach Standorten, Saisongesch&auml;ft oder unterschiedlichen Konditionen. Auch der umweltfreundliche Versand mit GoGreen wird als separate Teilnahme hinterlegt. Die Teilnahme ist 2-stellig numerisch von 00 bis 99 oder alphanumerisch von AA bis ZZ. Sie wird vom DHL Vertrieb vergeben. Zu jedem DHL Produkt (Verfahren) kann ein H&auml;ndler ein oder mehrere Teilnahmen verwenden. Es empfiehlt sich daher, dass die Anzahl der Teilnahmen bei der Konfiguration der Schnittstelle variabel zu halten.</p>
 
 <h3 id="subsection19"><strong>4.10&nbsp; Separate Deaktivierbarkeit</strong></h3>
 
@@ -555,9 +555,9 @@ Um den Ausschluss von Versandarten f&uuml;r das DHL Modul sicherzustellen, sollt
 Die Sendungsdaten in der CSV-Datei enthalten, wenn m&ouml;glich, eine Abrechnungsnummer.<br />
 Diese Abrechnungsnummer setzt sich aus der EKP, einer Verfahrens- und einer Teilnahmenummer zusammen.<br />
 Die EKP wird global gesetzt; Verfahrens- und Teilnahmenummern werden mit Versandarten verkn&uuml;pft.<br />
-Dies wird &uuml;ber &quot;Erweiterungen &gt; Module &gt; Post &amp; DHL Versand&nbsp;&gt; Einstell.&quot; konfiguriert.<br />
+Dies wird &uuml;ber <b>Erweiterungen &gt; Module &gt; Post &amp; DHL Versand&nbsp;&gt; Einstell.</b> konfiguriert.<br />
 Wenn eine Bestellung abgeschlossen wird, wird die konfigurierte EKP sowie die mit der gew&auml;hlten Versandart verkn&uuml;pfte Verfahrens- bzw. Teilnahmenummer in die Bestellung &uuml;bernommen.<br />
-Diese Informationen k&ouml;nnen nachtr&auml;glich &uuml;ber &quot;Bestellungen verwalten &gt; Bestellungen &gt; DHL&quot; ge&auml;ndert werden.<br />
+Diese Informationen k&ouml;nnen nachtr&auml;glich &uuml;ber <b>Bestellungen verwalten &gt; Bestellungen &gt; DHL</b> ge&auml;ndert werden.<br />
 Wenn einer Bestellung die Information &uuml;ber EKP, Verfahrens- oder Teilnahmenummer fehlen, wird diese erg&auml;nzt, sofern eine EKP konfiguriert bzw. eine Verfahrens- oder Teilnahmenummer mit der Versandart verkn&uuml;pft ist.</p>
 
 <p>&nbsp;</p>
