@@ -152,13 +152,10 @@ composer dump-autoload
 
 <h3 id="subsection7">3.5 Eintragen des API-Schl&uuml;ssels f&uuml;r Google Maps</h3>
 
-<p>Siehe <a href="https://projects.mediaopt.de/projects/mopt-postp-ua/wiki#46-Standortsuche">Standortsuche</a><br />
+Den erstellten und freigeschalteten Google API-Schl&uuml;ssel tragen Sie bitte ins&nbsp;Modul <b>Einstellungen &gt; Standortsuche &gt; API-Schl&uuml;ssel. </b><br />
 <br />
-Den erstellten und freigeschalteten Google API-Schl&uuml;ssel tragen Sie bitte ins&nbsp;Modul Einstellungen -&gt; Standortsuche -&gt; API-Schl&uuml;ssel.<br />
-<br />
-Den erstellten DHL Location API Key tragen Sie bitte ins Modul Einstellungen -&gt; Standortsuche -&gt;&nbsp;DHL Standortsuche Passwort.</p>
+Den erstellten DHL Location API Key tragen Sie bitte ins Modul <b>Einstellungen &gt; Standortsuche &gt;&nbsp;DHL Standortsuche Passwort.</b></p>
 
-<p>&nbsp;</p>
 
 <h3 id="subsection8">3.6 Registrierung bei DHL</h3>
 
