@@ -160,7 +160,7 @@ Den erstellten DHL Location API Key tragen Sie bitte ins Modul Einstellungen -&g
 
 <h3 id="subsection8">3.6 Registrierung bei DHL</h3>
 
-<p>Um neben den Wunschzustellung Services auch die Versand-Services nutzen zu k&ouml;nnen, ist ein Zugang zum <a href="https://www.dhl-geschaeftskundenportal.de">DHL Gesch&auml;ftskundenportal</a> erforderlich. Dar&uuml;ber hinaus m&uuml;ssen Sie f&uuml;r die Versandabwicklung &uuml;ber das Gesch&auml;ftskundenportal freigeschaltet sein - in diesem Fall ist der Men&uuml;punkt Versandabwicklung sichtbar. Bitte kontaktieren Sie f&uuml;r die Freischaltung Ihren DHL Kundenberater.</p>
+<p>Um neben den Wunschzustellung Services auch die Versand-Services nutzen zu k&ouml;nnen, ist ein Zugang zum <a href="https://geschaeftskunden.dhl.de/">DHL Gesch&auml;ftskundenportal</a> erforderlich. Dar&uuml;ber hinaus m&uuml;ssen Sie f&uuml;r die Versandabwicklung &uuml;ber das Gesch&auml;ftskundenportal freigeschaltet sein - in diesem Fall ist der Men&uuml;punkt Versandabwicklung sichtbar. Bitte kontaktieren Sie f&uuml;r die Freischaltung Ihren DHL Kundenberater.</p>
 
 ![image](https://github.com/mediaopt/dhl-oxid-hub/assets/138779501/4b62293a-587d-4d6c-acce-296fe3336a33)
 
@@ -367,7 +367,7 @@ Um den Ausschluss von Versandarten f&uuml;r das DHL Modul sicherzustellen, sollt
 
 <p><strong>Bitte beachten Sie:&nbsp;Der Service Premium kann ausschlie&szlig;lich bei Paket International angewendet werden.</strong></p>
 
-![image](https://github.com/mediaopt/dhl-oxid-hub/assets/138779501/8643d9a4-0d25-4666-beee-d6919e84f82b)
+![image](https://github.com/mediaopt/dhl-oxid-hub/assets/138779501/f8b783d8-a194-499e-8e23-b85473628b59)
 ![image](https://github.com/mediaopt/dhl-oxid-hub/assets/138779501/bd1bc3d2-356a-4b74-960b-a568beb09282)
 ![image](https://github.com/mediaopt/dhl-oxid-hub/assets/138779501/c5c6acbb-c477-4b84-8375-9490d8e18002)
 
@@ -385,7 +385,9 @@ Um den Ausschluss von Versandarten f&uuml;r das DHL Modul sicherzustellen, sollt
 
 <p>Bitte beachten Sie: die Verantwortung f&uuml;r die Besorgung des l&auml;nderspezifischen Aufpreises tr&auml;gt ausschlie&szlig;lich der DHL-Kunde. Die Deutsche Post stellt&nbsp;keine Informationen &uuml;ber die voraussichtlichen Einfuhrabgaben zur Verf&uuml;gung. Es gibt aber verschiedene Anbieter die einen Duty &amp; Tax Calculator anbieten mit dem im Vorfeld die Abgaben berechnet werden k&ouml;nnen. Diese Abgaben k&ouml;nnen Sie dann ihren Kunden sofort bei Checkout in die Gesamtsumme miteinberechnen.&nbsp;</p>
 
-<p>F&uuml;r mehr Informationen sehen Sie bitte:&nbsp;<a data-rich-file-id="1580" href="/system/rich/rich_files/rich_files/000/001/580/original/D_20220701_PDDP_Kundenpr%C3%A4sentation_DE.pdf">D_20220701_PDDP_Kundenpr&auml;sentation_DE.pdf</a></p>
+<p>F&uuml;r mehr Informationen sehen Sie bitte:
+[D_20220701_PDDP_Kundenpräsentation_DE.pdf](https://github.com/mediaopt/dhl-oxid-hub/files/12028717/D_20220701_PDDP_Kundenprasentation_DE.pdf)
+</p>
 
 <p>So wird die Option im Oxid Backend konfiguriert:&nbsp;</p>
 
