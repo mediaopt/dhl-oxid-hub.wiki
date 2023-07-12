@@ -18,7 +18,7 @@
         <li><a href="#subsection8">3.6 Registrierung bei DHL</a></li>
         <li><a href="#subsection9">3.7 Gewählte Wunschzustellungservices in Bestätigungsmail anzeigen</a></li>
        </li>
-    <li><a href="#section3">4. Konfiguration</a> <ul>
+    <li><a href="#section4">4. Konfiguration</a> <ul>
         <li><a href="#subsection10">4.1 Zugangsdaten</a></li>
         <li><a href="#subsection11">4.2 Internetmarke</a></li>
         <li><a href="#subsection12">4.3 Warenpost (auch international)</a></li>
@@ -175,7 +175,7 @@ Bei Bedarf k&ouml;nnen die Informationen hiermit in das gew&uuml;nschte E-Mailte
 
 <p>&nbsp;</p>
 
-<h2 id="section4"><strong>4. Konfiguration</strong></h2>
+<h2 id="section4">4. Konfiguration</h2>
 
 <p>Unter&nbsp;<em>Erweiterung &gt; Module &gt; DHL Post &amp; Paket Versand &gt; Einstellungen </em>kann das Modul konfiguriert werden.</p>
 
