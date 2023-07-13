@@ -41,7 +41,7 @@
        </li>
    <li><a href="#section5">5. Versandlabelerzeugung </a> <ul>
         <li><a href="#subsection29">5.1 Einzelnes Label erzeugen</a></li>
-        <li><a href="#subsection30">5.2 Indivuduelles Versandlabel erstellen</a></li>
+        <li><a href="#subsection30">5.2 Individuelles Versandlabel erstellen</a></li>
         <li><a href="#subsection31">5.3 Versandlabel in der DHL Stapelverabeitung</a></li>
         <li><a href="#subsection32">5.4  Automatische Versandlabelerstellung</a></li>
        </li>
@@ -526,7 +526,7 @@ Um den Ausschluss von Versandarten f&uuml;r das DHL Modul sicherzustellen, sollt
 
 ![image](https://github.com/mediaopt/dhl-oxid-hub/assets/138779501/d0227eed-3f1a-4442-8c76-80920bbb5207)
 
-<h3 id="subsection30"><strong>5.2&nbsp; Indivuduelles Versandlabel erstellen</strong></h3>
+<h3 id="subsection30"><strong>5.2&nbsp; Individuelles Versandlabel erstellen</strong></h3>
 
 <p>Im gleichen Tab haben Sie auch die M&ouml;glichkeit ein induviduelles Versandlabel erstellen. Dabei k&ouml;nnen Sie die Eingabewerte wie beispielsweise die Adresse oder das Paketgewicht vor dem Absenden bearbeiten.</p>
 
