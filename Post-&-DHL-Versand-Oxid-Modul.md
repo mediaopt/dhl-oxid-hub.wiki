@@ -42,7 +42,7 @@
    <li><a href="#section5">5. Versandlabelerzeugung </a> <ul>
         <li><a href="#subsection29">5.1 Einzelnes Label erzeugen</a></li>
         <li><a href="#subsection30">5.2 Indivuduelles Versandlabel erstellen</a></li>
-        <li><a href="#subsection31">5.3 Versandlabel in der DHL Spapelverabeitung</a></li>
+        <li><a href="#subsection31">5.3 Versandlabel in der DHL Stapelverabeitung</a></li>
         <li><a href="#subsection32">5.4  Automatische Versandlabelerstellung</a></li>
        </li>
    <li><a href="#section6">6. CSV-Export</a></li>
@@ -532,7 +532,7 @@ Um den Ausschluss von Versandarten f&uuml;r das DHL Modul sicherzustellen, sollt
 
 ![image](https://github.com/mediaopt/dhl-oxid-hub/assets/138779501/b44ac88f-3b83-4449-9dda-cdc9182df715)
 
-<h3 id="subsection31"><strong>5.3&nbsp; Versandlabel in der DHL Spapelverabeitung</strong></h3>
+<h3 id="subsection31"><strong>5.3&nbsp; Versandlabel in der DHL Stapelverabeitung</strong></h3>
 
 <p>Sollten Sie mehrere Versandlabel gleichzeitig erstellen lassen wollen, so k&ouml;nnen Sie diese unter DHL Stapelverarbeitung ausw&auml;hlen und dann f&uuml;r alle gew&auml;hlten Bestellungen Label erstellen lassen.</p>
 
