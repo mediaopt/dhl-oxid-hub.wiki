@@ -92,50 +92,21 @@ Sollten Sie Bedenken bez&uuml;glich der Installation des Moduls haben, lassen Si
 
 <p>Bitte beachten Sie: damit das Modul problemlos funktioniert, muss es auf Ihrem PHP-Server <a href="https://www.php.net/manual/en/book.soap.php">die SOAP-Erweiterung</a> installiert werden.&nbsp;</p>
 
-<h3 id="subsection3">3.1 Dateien kopieren</h3> 
+<h3 id="subsection3">3.1 Composer Installation</h3> 
 
-<ul>
-	<li>Stellen Sie eine Verbindung z.B. via FTP zu Ihrem Webserver her.</li>
-	<li>Kopieren Sie den Inhalt des Verzeichnisses src/modules&nbsp;in das Stammverzeichnis ihres Shops.</li>
-</ul>
-
-<h3 id="subsection4">3.2 Autoload hinzufügen </h3> 
-
-<p>Bitte f&uuml;gen Sie folgenden Eintrag in der composer.json Ihrer Oxid-Installation hinzu:</p>
+<p>F&uuml;hren Sie im Stammverzeichnis Ihres Shops folgende&nbsp;Befehle aus:</p>
 
 <pre style="margin-left: 40px;">
-&quot;autoload&quot;: {
-    &quot;psr-4&quot;: {
-      &quot;Mediaopt\\DHL\\&quot;: &quot;source/modules/mo/mo_dhl&quot;
-    }
-  }</pre>
-
-<p>F&uuml;hren Sie danach im gleichen Ordner folgende&nbsp;Befehle aus:</p>
-
-<pre style="margin-left: 40px;">
-composer dump-autoload
+composer require mediaopt/dhl-oxid:dev-master --with-all-dependencies
 </pre>
-
 <pre style="margin-left: 40px;">
-./vendor/bin/oe-console oe:module:install-configuration source/modules/mo/mo_dhl
+chmod -R 777 source/modules/mo
 
-./vendor/bin/oe-console oe:module:apply-configuration
+chmod -R 777 var/configuration
 </pre>
 
 <p>Somit sehen Sie das Modul in der Liste der Erweiterungen.&nbsp;<br />
 &nbsp;</p>
-
-<p>F&uuml;r Oxid 6.2 und h&ouml;her m&uuml;ssen Sie den Ordner var/configuration beschreibbar machen (chmod 777).<br />
-&nbsp;</p>
-
-<p><em><strong>Wenn Sie das Modul updaten</strong></em>, m&uuml;ssen die Befehle:</p>
-
-<pre style="margin-left: 40px;">
-./vendor/bin/oe-console oe:module:install-configuration source/modules/mo/mo_dhl 
-
-./vendor/bin/oe-console oe:module:apply-configuration</pre>
-
-<p>abschlie&szlig;end nochmal ausgef&uuml;hrt werden, damit die neue Version auch &uuml;bernommen wird.</p>
 
 <h3 id="subsection5">3.3 Modul aktivieren </h3> 
 
