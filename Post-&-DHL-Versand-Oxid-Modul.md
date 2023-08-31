@@ -179,11 +179,6 @@ Des Weiteren k&ouml;nnen Sie daf&uuml;r eine separate Versandart anlegen und sie
 
 <p>Seit dem Update auf die Version 1.6.0 l&auml;uft die Warenpost &uuml;ber DHL GKV,&nbsp; f&uuml;r die Einrichtung und Konfiguration wenden Sie sich bitte an <a href="https://projects.mediaopt.de/projects/mopt-postp-ua/wiki/Wiki/#36-Registrierung-bei-DHL">DHL</a>.</p>
 
-<p>F&uuml;r die Benutzung der&nbsp;Warenpost in Ihrem Shop&nbsp;brauchen Sie ein Konto bei der Portokasse:&nbsp;<a href="https://portokasse.deutschepost.de/portokasse/#!/">https://portokasse.deutschepost.de/portokasse/#!/</a></p>
-
-<p>Tragen Sie Ihre Portokasse-Zugangsdaten ins entsprechende Feld in den Moduleinstellungen ein uns speichern Sie sie.&nbsp;</p>
-
-<p>Des Weiteren k&ouml;nnen Sie daf&uuml;r eine separate Versandart anlegen und sie unter dem&nbsp;Reiter DHL entsprechend konfigurieren.&nbsp;</p>
 
 <p>&nbsp;</p>
 
