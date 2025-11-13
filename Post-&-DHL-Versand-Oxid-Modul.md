@@ -97,7 +97,7 @@ Sollten Sie Bedenken bez&uuml;glich der Installation des Moduls haben, lassen Si
 <p>F&uuml;hren Sie im Stammverzeichnis Ihres Shops folgende&nbsp;Befehle aus:</p>
 
 <pre style="margin-left: 40px;">
-composer require mediaopt/dhl-oxid:dev-master --with-all-dependencies
+composer require mediaopt/dhl-oxid:dev-main --with-all-dependencies
 </pre>
 <pre style="margin-left: 40px;">
 chmod -R 777 source/modules/mo
